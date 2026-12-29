@@ -1,6 +1,6 @@
 # OpenCode configuration pack for WebEngine
 
-Designed for Drew's Windows OpenCode installation under `C:\Users\Stink\.config\opencode\` (the `~/.config/opencode/` notation works in OpenCode configuration).
+Designed for Drew's Windows OpenCode installation under `Stink\.config\opencode\` (the `~/.config/opencode/` notation works in OpenCode configuration).
 
 ## Install
 
