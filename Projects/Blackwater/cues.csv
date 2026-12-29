@@ -1,0 +1,11 @@
+id,trigger,owner,action,ack,fallback
+Q01,Local rehearsal armed,Operator,Show local card and check mix,Card visible and meters active,HOLD
+Q02,Host nod,Operator,Take venue wide,House lights visible,HOLD
+Q03,Spoken introduction,Operator,Fade to warm look and take medium,Face readable,HOLD
+Q04,Artist says song name,Operator,Show approved title,Correct title visible,HOLD
+Q05,First downbeat,Operator,Clear title and hold medium,No overlay,HOLD
+Q06,Chorus repeats,Operator,Remain on medium until final chord,Performer stays framed,HOLD
+Q07,Last chord decays,Operator,Restore wide and house lights,Room visible,HOLD
+Q08,Host exits,Operator,Take closing card,Card and intended audio confirmed,HOLD
+HOLD,Any picture failure,Operator,Take independent OBS card and retain mix,Card stable and music audible,END
+END,Caller ends rehearsal,Operator,Confirm local recording stopped and reopen master,File playable,STOP
